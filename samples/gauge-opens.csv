@@ -1,7 +1,7 @@
 orientation,ticket,slot_options
-left,J,L+C
-left,H,R+C
-right,J,R+C
-right,H,L+C
+left,J,L+C+D
+left,H,R+C+D
+right,J,R+C+D
+right,H,L+C+D
 both,X,L&R
-both,U,outer
+both,U,C

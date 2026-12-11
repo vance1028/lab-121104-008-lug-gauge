@@ -20,7 +20,7 @@ module bench_source(input wire clk,reset,input wire [6:0] drive,input wire [23:0
             if(drive[2] && travel==0 && gauge==0)
                 locked<=station;
             if(drive[3] && !drive[5] && locked!=0) begin locked<=0; released<=1; end
-            if(drive[4] && travel==0 && locked==station && locked!=0) gauge<=data[22:21];
+            if(drive[4] && travel==0 && locked==station && locked!=0 && gauge==0) gauge<=data[22:21];
             if(drive[6] && !drive[5]) gauge<=0;
         end
     end

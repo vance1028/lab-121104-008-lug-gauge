@@ -1,0 +1,7 @@
+case,arrival,fixture,physical_lock,offset_lo,offset_hi
+boundary,16,right,2,1,6
+boundary,24,right,2,4,4
+early,16,right,2,1,6
+early,26,right,2,4,4
+positive,16,right,2,1,6
+positive,24,right,2,4,4
