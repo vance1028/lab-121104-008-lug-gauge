@@ -1,0 +1,7 @@
+case,orientation,point,read_lo,read_hi,gauge
+boundary,left,1,319,321,short
+boundary,left,2,327,329,short+long
+boundary,left,3,344,346,long
+boundary,right,1,344,346,long
+boundary,right,2,327,329,long+short
+boundary,right,3,319,321,short

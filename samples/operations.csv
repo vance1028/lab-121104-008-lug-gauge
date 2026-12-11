@@ -1,0 +1,8 @@
+case,cycle,kind,id,fixture,point
+boundary,1,old-lock,R1,L2,1
+boundary,2,hold,H2,L2orR2,2
+boundary,3,hold,H3,L2orR2,3
+boundary,4,attempt-issue,U4,R2,1
+boundary,6,receive,W6,R2,1
+boundary,7,request,V7,R2,2
+boundary,8,repeat,U4,R2,1
