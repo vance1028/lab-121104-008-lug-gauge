@@ -11,9 +11,13 @@ boundary,16,settle,R,right,0
 boundary,18,observe,R,right,1
 boundary,19,observe,R,right,2-long
 boundary,22,observe,R,right,2-short
+boundary,22,attempt-sign,V,right,D
 boundary,23,try-sign,R,right,3
+boundary,24,attempt-sign,V,right,D
 boundary,24,release-gauge,R,right,3
 boundary,27,repeat,R,right,3
 early,23,try-sign,R,right,3
+early,24,attempt-sign,V,right,D
 early,25,retry,R,right,3
 positive,23,try-sign,R,right,3
+positive,24,attempt-sign,V,right,D
